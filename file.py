@@ -1,0 +1,8 @@
+file = open(r"D:\SDET_Preperation\Python\sample.txt","r")
+#line=file.readlines()
+#print(line)
+line2=file.readline()
+line3=file.readline()
+print(line2)
+print(line3)
+file.close()
